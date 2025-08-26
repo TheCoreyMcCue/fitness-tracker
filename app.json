@@ -1,0 +1,54 @@
+{
+  "expo": {
+    "name": "fitness-dashboard",
+    "slug": "fitness-dashboard",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "fitnessdashboard",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "bundleIdentifier": "com.coreymccue.fitnessdashboard",
+      "supportsTablet": true,
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "b7dad8ff-8ae3-4ac9-9043-a7324cb366de"
+      },
+      "supabaseUrl": "https://btcgjhdtyyootrtmfqxg.supabase.co",
+      "supabaseAnon": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJ0Y2dqaGR0eXlvb3RydG1mcXhnIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTYxNDMyMjksImV4cCI6MjA3MTcxOTIyOX0.L0L_Z-zzEwuj5Tv7XOcmrUehSpG-WZznkgdnnhs4f7Y"
+    }
+  }
+}
